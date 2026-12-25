@@ -166,6 +166,7 @@ a {
 .media-box {
   position: relative;
   width: 100%;
+  height: 185px;
   border: 0;
   border-bottom: 1px solid var(--border);
   padding: 0;
@@ -471,14 +472,14 @@ a {
 .media-shot {
   display: block;
   height: 185px;
-  background-color: #141a18;
+  background-color: #111614;
 }
 
 .app-screenshot {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
+  object-position: center;
   display: block;
   transition: transform 0.3s ease;
 }
