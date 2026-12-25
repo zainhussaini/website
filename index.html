@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zain Hussaini</title>
+  <meta name="description" content="Personal portfolio of Zain Hussaini — orbital math tools, visual experiments, and small apps." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23141414'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23f97316' stroke-width='2.5'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Header / Hero -->
+    <header class="site-header">
+      <div class="top-bar">
+        <a href="#" class="brand mono">zain<span>.hussaini</span></a>
+        <nav class="nav mono" aria-label="Primary">
+          <a href="#projects">projects</a>
+        </nav>
+      </div>
+
+      <div class="hero">
+        <h1 class="mono">Zain Hussaini</h1>
+        <p class="hero-bio">
+          Software engineer building orbital math tools, visual experiments, and small apps.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary mono">Explore projects</a>
+          <a href="https://www.linkedin.com/in/zainhussaini/" target="_blank" rel="noreferrer" class="btn btn-ghost mono">LinkedIn &#8599;</a>
+          <a href="https://github.com/zainhussaini" target="_blank" rel="noreferrer" class="btn btn-ghost mono">GitHub &#8599;</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Selected Projects (Tier 1) -->
+    <main id="projects" class="projects-section">
+      <div class="section-head">
+        <h2 class="mono">Selected Projects</h2>
+        <span class="section-count mono">05 projects</span>
+      </div>
+
+      <!-- Featured Hero Project: solar-system-wallpaper -->
+      <article class="card card-featured">
+        <button type="button" class="media-box media-featured" id="open-solar-lightbox" aria-label="View full-resolution solar system wallpaper">
+          <img
+            src="assets/solar-system-thumb.webp"
+            alt="Accurately scaled ultrawide solar system wallpaper rendered with a power-law distance scale and Hipparcos catalog stars"
+            loading="eager"
+          />
+          <span class="media-badge mono">3440 &times; 1440 &middot; click to expand</span>
+        </button>
+        <div class="card-body card-body-featured">
+          <div class="card-info">
+            <div class="card-title-row">
+              <h3 class="mono">solar-system-wallpaper</h3>
+              <span class="tag mono">Python</span>
+              <span class="tag mono">NASA/JPL Data</span>
+            </div>
+            <p class="card-desc">
+              Generates ultrawide and dual-monitor solar system wallpapers using a power-law ("root") distance scale anchored to the Sun's radius. Horizontal axes map planet distances in AU, vertical axes map moon orbits, and the backdrop renders real Hipparcos/Tycho stars with spectral color tints.
+            </p>
+          </div>
+          <a href="https://github.com/zainhussaini/solar-system-wallpaper" target="_blank" rel="noreferrer" class="btn btn-ghost mono card-link">View repo &#8599;</a>
+        </div>
+      </article>
+
+      <!-- 2x2 Grid for remaining 4 projects -->
+      <div class="projects-grid">
+        <!-- salat -->
+        <article class="card">
+          <div class="media-box media-salat">
+            <div class="salat-diagram">
+              <svg viewBox="0 0 210 156" class="salat-geo-svg" role="img" aria-label="Solar altitude and twilight geometry diagram showing Fajr, Dhuhr, Asr, and Isha">
+                <text x="105" y="14" fill="#a1a1aa" font-size="9.5" text-anchor="middle" font-family="Roboto Mono, monospace">Solar altitude &amp; twilight</text>
+                <!-- Sky & twilight arcs -->
+                <path d="M 22 104 A 83 83 0 0 1 188 104" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.34)" stroke-width="1" stroke-dasharray="3 3" />
+                <!-- Twilight wedges (-18° to 0°) -->
+                <path d="M 105 104 L 22 104 A 83 83 0 0 0 26 129 Z" fill="rgba(129,140,248,0.22)" />
+                <path d="M 105 104 L 188 104 A 83 83 0 0 1 184 129 Z" fill="rgba(167,139,250,0.22)" />
+                <!-- Horizon line -->
+                <line x1="12" y1="104" x2="198" y2="104" stroke="rgba(255,255,255,0.45)" stroke-width="1.2" />
+                <!-- Rays -->
+                <line x1="105" y1="104" x2="26" y2="129" stroke="rgba(129,140,248,0.75)" stroke-width="1" />
+                <line x1="105" y1="104" x2="105" y2="21" stroke="rgba(255,255,255,0.18)" stroke-width="1" stroke-dasharray="2 3" />
+                <line x1="105" y1="104" x2="152" y2="35" stroke="rgba(251,191,36,0.58)" stroke-width="1" />
+                <!-- Sun markers -->
+                <circle cx="105" cy="21" r="4" fill="#fde68a" />
+                <circle cx="152" cy="35" r="3.5" fill="#fbbf24" />
+                <circle cx="26" cy="129" r="3" fill="#818cf8" />
+                <circle cx="184" cy="129" r="3" fill="#a78bfa" />
+                <circle cx="105" cy="104" r="2.5" fill="#f4f4f5" />
+                <!-- Labels -->
+                <text x="60" y="97" fill="#71717a" font-size="8.2" text-anchor="middle" font-family="Roboto Mono, monospace">0&deg; horizon</text>
+                <text x="16" y="143" fill="#a5b4fc" font-size="8.5" text-anchor="start" font-family="Roboto Mono, monospace">Fajr &minus;15&deg;/&minus;18&deg;</text>
+                <text x="194" y="143" fill="#c4b5fd" font-size="8.5" text-anchor="end" font-family="Roboto Mono, monospace">Isha</text>
+                <text x="115" y="27" fill="#fef3c7" font-size="8.5" font-family="Roboto Mono, monospace">Dhuhr</text>
+                <text x="160" y="38" fill="#fcd34d" font-size="8.5" font-family="Roboto Mono, monospace">Asr</text>
+              </svg>
+            </div>
+            <div class="salat-table-pane">
+              <div class="salat-table-head mono">
+                <span class="salat-loc">Dec 24 &middot; PST</span>
+              </div>
+              <div class="salat-times mono" id="salat-times">
+                <div class="salat-row"><span>fajr</span><span class="hi">06:02</span></div>
+                <div class="salat-row"><span>sunrise</span><span>07:20</span></div>
+                <div class="salat-row"><span>dhuhr</span><span>12:08</span></div>
+                <div class="salat-row"><span>asr</span><span>14:38</span></div>
+                <div class="salat-row"><span>maghrib</span><span class="hi">16:55</span></div>
+                <div class="salat-row"><span>isha</span><span class="hi">18:13</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-head-inline">
+              <h3 class="mono">salat</h3>
+              <span class="meta mono">&#9733; 10 &middot; v1.2.0</span>
+            </div>
+            <p class="card-desc">
+              Zero-dependency Python package that calculates Islamic prayer times using exact orbital dynamics equations instead of approximations, with type hints and 7 supported standards (ISNA, MWL, Egypt, Tehran, Jafari, Makkah, Karachi).
+            </p>
+            <div class="card-foot">
+              <div class="tags">
+                <span class="tag mono">Python</span>
+                <span class="tag mono">Orbital Mechanics</span>
+              </div>
+              <a href="https://github.com/zainhussaini/salat" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- uniform-grayscale-image -->
+        <article class="card">
+          <div class="media-box media-gray" id="gray-container">
+            <div class="gray-toolbar">
+              <span id="gray-label" class="media-pill mono">RGB view</span>
+              <button type="button" id="toggle-gray" class="media-btn mono">Convert to grayscale</button>
+            </div>
+            <div class="gray-pair">
+              <figure class="gray-frame">
+                <img class="img-rgb" src="assets/grayscale-orig-rgb.webp" alt="Original RGB image" />
+                <img class="img-gray" src="assets/grayscale-orig-gray.webp" alt="Original image converted to grayscale" />
+                <figcaption class="mono">Original</figcaption>
+              </figure>
+              <figure class="gray-frame">
+                <img class="img-rgb" src="assets/grayscale-conv-rgb.webp" alt="Converted RGB image with uniform grayscale luminance" />
+                <img class="img-gray" src="assets/grayscale-conv-gray.webp" alt="Converted image rendered as uniform grayscale" />
+                <figcaption class="mono">Converted</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-head-inline">
+              <h3 class="mono">uniform-grayscale-image</h3>
+              <span class="meta mono">&#9733; 3</span>
+            </div>
+            <p class="card-desc">
+              Algorithm that preserves hue in HSV space while shifting saturation and value so a colorful image collapses into one flat, uniform shade of gray when converted with the NTSC luminance formula.
+            </p>
+            <div class="card-foot">
+              <div class="tags">
+                <span class="tag mono">Python</span>
+                <span class="tag mono">OpenCV</span>
+              </div>
+              <a href="https://github.com/zainhussaini/uniform-grayscale-image" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- quran-translation-practice -->
+        <article class="card">
+          <a href="https://quran-translation-practice-v2.web.app/" target="_blank" rel="noreferrer" class="media-box media-shot" aria-label="Open live Quran Translation Practice app">
+            <img
+              class="app-screenshot"
+              src="assets/quran-app-thumb.webp"
+              alt="Screenshot of the Quran Translation Practice web app in dark mode showing Ayat al-Kursi (2:255)"
+              loading="lazy"
+            />
+          </a>
+          <div class="card-body">
+            <div class="card-head-inline">
+              <h3 class="mono">quran-translation-practice</h3>
+              <span class="meta mono">Web App</span>
+            </div>
+            <p class="card-desc">
+              Full-stack web app for actively practicing Quran translation. Built with a Python backend (Dockerized), React + Vite + TypeScript frontend, and Firebase integration.
+            </p>
+            <div class="card-foot">
+              <div class="tags">
+                <span class="tag mono">React / TS</span>
+                <span class="tag mono">Python</span>
+                <span class="tag mono">Firebase</span>
+              </div>
+              <div class="card-links">
+                <a href="https://quran-translation-practice-v2.web.app/" target="_blank" rel="noreferrer" class="repo-link mono">Live &#8599;</a>
+                <a href="https://github.com/zainhussaini/quran-translation-practice" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- country-borders -->
+        <article class="card">
+          <div class="media-box media-video">
+            <video
+              class="border-video"
+              src="assets/country-borders.mp4"
+              poster="assets/country-borders-poster.webp"
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label="Looping globe video showing countries marked with their flags and connected by shared land borders"
+            ></video>
+          </div>
+          <div class="card-body">
+            <div class="card-head-inline">
+              <h3 class="mono">country-borders</h3>
+              <span class="meta mono">Visualization</span>
+            </div>
+            <p class="card-desc">
+              Renders a looping 3D globe video placing each country's flag at its geographic center and connecting neighboring countries with lines across shared land borders.
+            </p>
+            <div class="card-foot">
+              <div class="tags">
+                <span class="tag mono">Python</span>
+                <span class="tag mono">Geo Data</span>
+              </div>
+              <a href="https://github.com/zainhussaini/country-borders" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer mono">
+      <span>Zain Hussaini &middot; Mountain View, CA</span>
+      <a href="#">Back to top &uarr;</a>
+    </footer>
+  </div>
+
+  <!-- Full-resolution lightbox for Solar System Wallpaper -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Full-resolution solar system wallpaper" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-bar mono">
+        <span>solar-system-wallpaper &middot; 3440 &times; 1440</span>
+        <div class="lightbox-actions">
+          <a href="https://raw.githubusercontent.com/zainhussaini/solar-system-wallpaper/main/images/3440x1440.png" target="_blank" rel="noreferrer" class="lightbox-link">Open raw PNG &#8599;</a>
+          <button type="button" id="close-lightbox" class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        </div>
+      </div>
+      <img src="https://raw.githubusercontent.com/zainhussaini/solar-system-wallpaper/main/images/3440x1440.png" alt="Full-resolution ultrawide solar system wallpaper" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
