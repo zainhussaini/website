@@ -44,3 +44,37 @@
     if (e.key === 'Escape' && !lightbox.hidden) close();
   });
 })();
+
+// ---- Live PyPI Downloads for salat ----
+(function initPyPIDownloads() {
+  const el = document.getElementById('salat-pypi-downloads');
+  if (!el) return;
+
+  const CACHE_KEY = 'salat_pypi_dm_v1';
+  const TTL_MS = 15 * 60 * 1000;
+
+  const render = (rawValue) => {
+    if (!rawValue) return;
+    const compact = String(rawValue).replace('/month', '/mo');
+    el.textContent = `${compact} \u00b7 PyPI \u2197`;
+  };
+
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) || 'null');
+    if (cached && Date.now() - cached.ts < TTL_MS) {
+      render(cached.value);
+      return;
+    }
+  } catch (_) {}
+
+  fetch('https://img.shields.io/pypi/dm/salat.json')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => {
+      if (!data || !data.value) return;
+      render(data.value);
+      try {
+        sessionStorage.setItem(CACHE_KEY, JSON.stringify({ value: data.value, ts: Date.now() }));
+      } catch (_) {}
+    })
+    .catch(() => {});
+})();

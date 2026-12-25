@@ -16,15 +16,16 @@
     <!-- Header / Hero -->
     <header class="site-header">
       <div class="hero">
-        <h1 class="mono">Zain Hussaini</h1>
+        <div class="hero-top">
+          <h1 class="mono">Zain Hussaini</h1>
+          <div class="hero-actions">
+            <a href="https://www.linkedin.com/in/zainhussaini/" target="_blank" rel="noreferrer" class="btn btn-ghost mono">LinkedIn &#8599;</a>
+            <a href="https://github.com/zainhussaini" target="_blank" rel="noreferrer" class="btn btn-ghost mono">GitHub &#8599;</a>
+          </div>
+        </div>
         <p class="hero-bio">
           Software engineer building orbital math tools, visual experiments, and small apps.
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary mono">Explore projects</a>
-          <a href="https://www.linkedin.com/in/zainhussaini/" target="_blank" rel="noreferrer" class="btn btn-ghost mono">LinkedIn &#8599;</a>
-          <a href="https://github.com/zainhussaini" target="_blank" rel="noreferrer" class="btn btn-ghost mono">GitHub &#8599;</a>
-        </div>
       </div>
     </header>
 
@@ -49,15 +50,15 @@
           <div class="card-body">
             <div class="card-head-inline">
               <h3 class="mono">solar-system-wallpaper</h3>
-              <span class="meta mono">Visualization</span>
             </div>
             <p class="card-desc">
-              Generates ultrawide and dual-monitor solar system wallpapers using a power-law ("root") distance scale anchored to the Sun's radius, with real Hipparcos/Tycho catalog stars.
+              Generates solar system wallpaper (sun, planets, moons) for any resolution display using a power-law distance scale anchored to the Sun's radius, with real Hipparcos catalog stars.
             </p>
             <div class="card-foot">
               <div class="tags">
                 <span class="tag mono">Python</span>
-                <span class="tag mono">NASA/JPL Data</span>
+                <span class="tag mono">Astronomy</span>
+                <span class="tag mono">Pillow</span>
               </div>
               <a href="https://github.com/zainhussaini/solar-system-wallpaper" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
             </div>
@@ -111,15 +112,16 @@
           <div class="card-body">
             <div class="card-head-inline">
               <h3 class="mono">salat</h3>
-              <span class="meta mono">&#9733; 10 &middot; v1.2.0</span>
+              <a href="https://pypi.org/project/salat/" target="_blank" rel="noreferrer" class="meta meta-link mono" id="salat-pypi-downloads">1.9k/mo &middot; PyPI &#8599;</a>
             </div>
             <p class="card-desc">
-              Zero-dependency Python package that calculates Islamic prayer times using exact orbital dynamics equations instead of approximations, with type hints and 7 supported standards (ISNA, MWL, Egypt, Tehran, Jafari, Makkah, Karachi).
+              Public Python package that calculates Islamic prayer times using exact orbital dynamics equations instead of approximations.
             </p>
             <div class="card-foot">
               <div class="tags">
                 <span class="tag mono">Python</span>
-                <span class="tag mono">Orbital Mechanics</span>
+                <span class="tag mono">Orbital Dynamics</span>
+                <span class="tag mono">PyPI</span>
               </div>
               <a href="https://github.com/zainhussaini/salat" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
             </div>
@@ -149,14 +151,14 @@
           <div class="card-body">
             <div class="card-head-inline">
               <h3 class="mono">uniform-grayscale-image</h3>
-              <span class="meta mono">&#9733; 3</span>
             </div>
             <p class="card-desc">
-              Algorithm that preserves hue in HSV space while shifting saturation and value so a colorful image collapses into one flat, uniform shade of gray when converted with the NTSC luminance formula.
+              Converts an RGB image so you can still clearly see what the picture is in color, yet when converted to black-and-white you lose all information and get one flat shade of gray.
             </p>
             <div class="card-foot">
               <div class="tags">
                 <span class="tag mono">Python</span>
+                <span class="tag mono">Image Processing</span>
                 <span class="tag mono">OpenCV</span>
               </div>
               <a href="https://github.com/zainhussaini/uniform-grayscale-image" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
@@ -177,19 +179,17 @@
           <div class="card-body">
             <div class="card-head-inline">
               <h3 class="mono">quran-translation-practice</h3>
-              <span class="meta mono">Web App</span>
             </div>
             <p class="card-desc">
-              Full-stack web app for actively practicing Quran translation. Built with a Python backend (Dockerized), React + Vite + TypeScript frontend, and Firebase integration.
+              Interactive web app for practicing Quran translation word-by-word or by full ayah, with audio playback, hints, and instant answer checking.
             </p>
             <div class="card-foot">
               <div class="tags">
-                <span class="tag mono">React / TS</span>
-                <span class="tag mono">Python</span>
-                <span class="tag mono">Firebase</span>
+                <span class="tag mono">Vibe-Coding</span>
+                <span class="tag mono">Linguistics</span>
               </div>
               <div class="card-links">
-                <a href="https://quran.zainhussaini.com/" target="_blank" rel="noreferrer" class="repo-link mono">Live &#8599;</a>
+                <a href="https://quran.zainhussaini.com/" target="_blank" rel="noreferrer" class="repo-link repo-link-primary mono">Live &#8599;</a>
                 <a href="https://github.com/zainhussaini/quran-translation-practice" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
               </div>
             </div>
@@ -214,7 +214,6 @@
           <div class="card-body">
             <div class="card-head-inline">
               <h3 class="mono">country-borders</h3>
-              <span class="meta mono">Visualization</span>
             </div>
             <p class="card-desc">
               Renders a looping 3D globe video placing each country's flag at its geographic center and connecting neighboring countries with lines across shared land borders.
@@ -222,7 +221,8 @@
             <div class="card-foot">
               <div class="tags">
                 <span class="tag mono">Python</span>
-                <span class="tag mono">Geo Data</span>
+                <span class="tag mono">3D Projection</span>
+                <span class="tag mono">Video</span>
               </div>
               <a href="https://github.com/zainhussaini/country-borders" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
             </div>
@@ -230,12 +230,6 @@
         </article>
       </div>
     </main>
-
-    <!-- Footer -->
-    <footer class="site-footer mono">
-      <span>Zain Hussaini &middot; Mountain View, CA</span>
-      <a href="#">Back to top &uarr;</a>
-    </footer>
   </div>
 
   <!-- Full-resolution lightbox for Solar System Wallpaper -->
@@ -253,6 +247,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
