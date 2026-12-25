@@ -35,33 +35,34 @@
         <span class="section-count mono">05 projects</span>
       </div>
 
-      <!-- Featured Hero Project: solar-system-wallpaper -->
-      <article class="card card-featured">
-        <button type="button" class="media-box media-featured" id="open-solar-lightbox" aria-label="View full-resolution solar system wallpaper">
-          <img
-            src="assets/solar-system-thumb.webp"
-            alt="Accurately scaled ultrawide solar system wallpaper rendered with a power-law distance scale and Hipparcos catalog stars"
-            loading="eager"
-          />
-          <span class="media-badge mono">3440 &times; 1440 &middot; click to expand</span>
-        </button>
-        <div class="card-body card-body-featured">
-          <div class="card-info">
-            <div class="card-title-row">
+      <div class="projects-grid">
+        <!-- solar-system-wallpaper -->
+        <article class="card">
+          <button type="button" class="media-box media-thumb" id="open-solar-lightbox" aria-label="View full-resolution solar system wallpaper">
+            <img
+              src="assets/solar-system-thumb.webp"
+              alt="Accurately scaled ultrawide solar system wallpaper rendered with a power-law distance scale and Hipparcos catalog stars"
+              loading="eager"
+            />
+            <span class="media-badge mono">3440 &times; 1440</span>
+          </button>
+          <div class="card-body">
+            <div class="card-head-inline">
               <h3 class="mono">solar-system-wallpaper</h3>
-              <span class="tag mono">Python</span>
-              <span class="tag mono">NASA/JPL Data</span>
+              <span class="meta mono">Visualization</span>
             </div>
             <p class="card-desc">
-              Generates ultrawide and dual-monitor solar system wallpapers using a power-law ("root") distance scale anchored to the Sun's radius. Horizontal axes map planet distances in AU, vertical axes map moon orbits, and the backdrop renders real Hipparcos/Tycho stars with spectral color tints.
+              Generates ultrawide and dual-monitor solar system wallpapers using a power-law ("root") distance scale anchored to the Sun's radius, with real Hipparcos/Tycho catalog stars.
             </p>
+            <div class="card-foot">
+              <div class="tags">
+                <span class="tag mono">Python</span>
+                <span class="tag mono">NASA/JPL Data</span>
+              </div>
+              <a href="https://github.com/zainhussaini/solar-system-wallpaper" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
+            </div>
           </div>
-          <a href="https://github.com/zainhussaini/solar-system-wallpaper" target="_blank" rel="noreferrer" class="btn btn-ghost mono card-link">View repo &#8599;</a>
-        </div>
-      </article>
-
-      <!-- 2x2 Grid for remaining 4 projects -->
-      <div class="projects-grid">
+        </article>
         <!-- salat -->
         <article class="card">
           <div class="media-box media-salat">
@@ -165,7 +166,7 @@
 
         <!-- quran-translation-practice -->
         <article class="card">
-          <a href="https://quran-translation-practice-v2.web.app/" target="_blank" rel="noreferrer" class="media-box media-shot" aria-label="Open live Quran Translation Practice app">
+          <a href="https://quran.zainhussaini.com/" target="_blank" rel="noreferrer" class="media-box media-shot" aria-label="Open live Quran Translation Practice app">
             <img
               class="app-screenshot"
               src="assets/quran-app-thumb.webp"
@@ -188,7 +189,7 @@
                 <span class="tag mono">Firebase</span>
               </div>
               <div class="card-links">
-                <a href="https://quran-translation-practice-v2.web.app/" target="_blank" rel="noreferrer" class="repo-link mono">Live &#8599;</a>
+                <a href="https://quran.zainhussaini.com/" target="_blank" rel="noreferrer" class="repo-link mono">Live &#8599;</a>
                 <a href="https://github.com/zainhussaini/quran-translation-practice" target="_blank" rel="noreferrer" class="repo-link mono">Repo &#8599;</a>
               </div>
             </div>

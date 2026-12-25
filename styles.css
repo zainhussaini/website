@@ -157,10 +157,6 @@ a {
   border-color: var(--border-hover);
 }
 
-.card-featured {
-  margin-bottom: 1.5rem;
-}
-
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -178,23 +174,23 @@ a {
   background-color: #09090b;
 }
 
-.media-featured {
+.media-thumb {
   display: block;
-  height: clamp(180px, 27vw, 270px);
+  height: 185px;
   cursor: zoom-in;
 }
 
-.media-featured img {
+.media-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
   display: block;
-  transition: transform 0.35s ease;
+  transition: transform 0.3s ease;
 }
 
-.media-featured:hover img {
-  transform: scale(1.02);
+.media-thumb:hover img {
+  transform: scale(1.03);
 }
 
 .media-space {
